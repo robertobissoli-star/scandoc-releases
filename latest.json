@@ -1,0 +1,7 @@
+{
+    "versionCode":  2,
+    "versionName":  "1.1",
+    "apkUrl":  "https://raw.githubusercontent.com/robertobissoli-star/scandoc-releases/main/ScanDoc-1.1.apk",
+    "sha256":  "19eed00452d8e62f97517df8116b82e7f46cf88676d0eca96b19a9a4a58f2d82",
+    "notes":  "Importazione di PDF in Archivio e Famiglia, aggancio dei bordi più stabile e aggiornamenti direttamente dall\u0027app."
+}
